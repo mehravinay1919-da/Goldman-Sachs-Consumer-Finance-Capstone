@@ -1,0 +1,124 @@
+GOLDMAN SACHS - CREDIT RISK WATCHLIST
+=============================================
+
+Total loans analysed: 270,299
+High-risk loans: 3,175
+Total amount at risk: $52,886,975.00
+
+STATE-WISE SUMMARY
+       high_risk_loans  amount_at_risk
+state                                 
+CA                 472       8362700.0
+NY                 295       4710425.0
+TX                 273       4541975.0
+FL                 260       4099675.0
+NJ                 114       2079875.0
+NC                 112       1759875.0
+IL                 104       1679525.0
+VA                  81       1521600.0
+GA                  85       1481275.0
+PA                  99       1396175.0
+OH                  76       1371700.0
+MI                  80       1224000.0
+AZ                  72       1177675.0
+MD                  70       1169800.0
+MA                  77       1160275.0
+CO                  58       1077350.0
+IN                  64       1033325.0
+MN                  59        979550.0
+MO                  55        952875.0
+NV                  51        848300.0
+WA                  52        831925.0
+LA                  43        793250.0
+TN                  49        764475.0
+CT                  43        755625.0
+SC                  39        668950.0
+AR                  37        603250.0
+AL                  38        545125.0
+OK                  32        536625.0
+WI                  37        535050.0
+OR                  26        489050.0
+KY                  24        394425.0
+MS                  23        386850.0
+KS                  23        350975.0
+HI                  14        275425.0
+AK                   9        254250.0
+NM                  15        238800.0
+UT                  14        234600.0
+NE                  13        208725.0
+RI                  14        176725.0
+MT                   7        165500.0
+NH                  10        164025.0
+ID                  11        149800.0
+SD                   9        136200.0
+WV                   7        118075.0
+ME                   6        104275.0
+WY                   5         98775.0
+VT                   6         76225.0
+ND                   5         73750.0
+DC                   3         70000.0
+DE                   4         58300.0
+
+GRADE-WISE SUMMARY
+       high_risk_loans  amount_at_risk
+grade                                 
+C                 1033      16778000.0
+D                  799      13810000.0
+B                  651       9833850.0
+E                  341       6291950.0
+A                  175       2714525.0
+F                  123       2433300.0
+G                   53       1025350.0
+
+STATUS-WISE SUMMARY
+                    high_risk_loans  amount_at_risk
+loan_status                                        
+Late (31-120 days)             3174      52846975.0
+Current                           1         40000.0
+
+AI-READY PROMPT
+=============================================
+
+I have generated a high-risk loan watchlist.
+
+Total loans analysed: 270299
+High-risk loans identified: 3175
+Total amount at risk: $52,886,975.00
+
+State-wise summary:
+       high_risk_loans  amount_at_risk
+state                                 
+CA                 472       8362700.0
+NY                 295       4710425.0
+TX                 273       4541975.0
+FL                 260       4099675.0
+NJ                 114       2079875.0
+NC                 112       1759875.0
+IL                 104       1679525.0
+VA                  81       1521600.0
+GA                  85       1481275.0
+PA                  99       1396175.0
+
+Grade-wise summary:
+       high_risk_loans  amount_at_risk
+grade                                 
+C                 1033      16778000.0
+D                  799      13810000.0
+B                  651       9833850.0
+E                  341       6291950.0
+A                  175       2714525.0
+F                  123       2433300.0
+G                   53       1025350.0
+
+Loan-status summary:
+                    high_risk_loans  amount_at_risk
+loan_status                                        
+Late (31-120 days)             3174      52846975.0
+Current                           1         40000.0
+
+Please analyse these aggregated results.
+Identify the major risk concentrations and suggest
+three practical actions for the credit risk team.
+
+Use only the information provided.
+Do not invent figures or assume causation.
